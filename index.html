@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Cardio AI Institute — Press Release & Promotional Messages</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --navy: #0a1e3c;
+  --blue: #0077be;
+  --sky: #1CB5E0;
+  --pink: #D4537E;
+  --pink-light: #fce7f0;
+  --teal: #0f6e56;
+  --teal-light: #d4f0e8;
+  --red: #ef4444;
+  --gold: #f59e0b;
+  --white: #ffffff;
+  --off-white: #f8fbff;
+  --gray: #64748b;
+  --light-border: #dbeafe;
+  --display: 'Playfair Display', Georgia, serif;
+  --body: 'DM Sans', system-ui, sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--off-white);color:var(--navy);line-height:1.7}
+
+/* ── NAV ── */
+.site-nav{background:var(--navy);padding:0 40px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;height:56px}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.nav-logo .circle{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--sky),var(--blue));display:flex;align-items:center;justify-content:center}
+.nav-logo .circle svg{width:20px;height:20px}
+.nav-logo span{color:white;font-size:14px;font-weight:600;letter-spacing:-.2px}
+.nav-links{display:flex;align-items:center;gap:2px;height:100%}
+
+/* top-level items */
+.nav-item{position:relative;height:100%;display:flex;align-items:center}
+.nav-item>a,.nav-btn{color:rgba(255,255,255,.7);font-size:12px;font-weight:500;text-decoration:none;padding:6px 13px;border-radius:20px;transition:all .2s;cursor:pointer;background:none;border:none;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.nav-item>a:hover,.nav-btn:hover{background:rgba(255,255,255,.1);color:white}
+.nav-item>a.active,.nav-btn.active{background:rgba(28,181,224,.15);color:var(--sky)}
+.nav-chevron{font-size:9px;opacity:.6;transition:transform .2s;display:inline-block}
+.nav-item.open .nav-chevron{transform:rotate(180deg)}
+.nav-cta{background:var(--red)!important;color:white!important;font-weight:700!important;border-radius:20px!important;padding:7px 16px!important}
+.nav-cta:hover{background:#dc2626!important;color:white!important}
+
+/* dropdown */
+.nav-dropdown{display:none;position:absolute;top:calc(100% + 4px);left:0;background:var(--navy);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:8px;min-width:240px;box-shadow:0 20px 60px rgba(0,0,0,.4);z-index:300}
+.nav-item.open .nav-dropdown{display:block;animation:fadeDown .15s ease}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+
+/* mega-dropdown (2-col) */
+.nav-dropdown.mega{min-width:480px;display:none;grid-template-columns:1fr 1fr;gap:4px;padding:12px}
+.nav-item.open .nav-dropdown.mega{display:grid}
+
+.dd-label{font-size:9.5px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,.3);text-transform:uppercase;padding:6px 10px 4px;display:block}
+.dd-link{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;border-radius:8px;text-decoration:none;transition:background .15s;color:rgba(255,255,255,.75)}
+.dd-link:hover{background:rgba(255,255,255,.07);color:white}
+.dd-link .dd-ico{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;margin-top:1px}
+.dd-link .dd-ico.blue{background:rgba(28,181,224,.15)}
+.dd-link .dd-ico.pink{background:rgba(212,83,126,.15)}
+.dd-link .dd-ico.teal{background:rgba(15,110,86,.2)}
+.dd-link .dd-ico.red{background:rgba(239,68,68,.15)}
+.dd-link .dd-ico.gold{background:rgba(245,158,11,.15)}
+.dd-link .dd-ico.purple{background:rgba(124,58,237,.15)}
+.dd-link .dd-text .t{font-size:12.5px;font-weight:600;color:white;line-height:1.3;display:block}
+.dd-link .dd-text .s{font-size:11px;color:rgba(255,255,255,.45);display:block;margin-top:2px;line-height:1.4}
+.dd-divider{height:1px;background:rgba(255,255,255,.07);margin:6px 0}
+.dd-new{background:var(--gold);color:#431407;font-size:8.5px;font-weight:800;padding:1px 5px;border-radius:8px;margin-left:4px;vertical-align:middle}
+
+/* mobile toggle */
+.nav-hamburger{display:none;flex-direction:column;gap:4px;cursor:pointer;padding:8px;background:none;border:none}
+.nav-hamburger span{display:block;width:20px;height:2px;background:rgba(255,255,255,.7);border-radius:2px}
+
+@media(max-width:768px){
+  .site-nav{padding:0 20px}
+  .nav-links{display:none;position:absolute;top:56px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:12px;border-top:1px solid rgba(255,255,255,.08);gap:0;height:auto}
+  .nav-links.mobile-open{display:flex}
+  .nav-item{height:auto;flex-direction:column;align-items:stretch}
+  .nav-item>a,.nav-btn{justify-content:space-between;border-radius:8px;padding:10px 12px}
+  .nav-dropdown,.nav-dropdown.mega{position:static;border:none;box-shadow:none;background:rgba(255,255,255,.04);border-radius:8px;padding:4px 8px;min-width:unset;display:none;grid-template-columns:1fr}
+  .nav-item.open .nav-dropdown,.nav-item.open .nav-dropdown.mega{display:flex;flex-direction:column}
+  .nav-hamburger{display:flex}
+  .nav-cta{text-align:center;margin-top:4px}
+}
+
+/* ── HERO ── */
+.hero{background:var(--navy);padding:80px 40px 72px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(28,181,224,.12),transparent);pointer-events:none}
+.hero::after{content:'';position:absolute;top:-60px;right:-60px;width:360px;height:360px;border-radius:50%;border:1.5px solid rgba(28,181,224,.08);pointer-events:none}
+.hero-inner{max-width:900px;margin:0 auto;position:relative}
+.hero-eyebrow{font-size:11px;letter-spacing:3px;color:var(--sky);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:8px}
+.hero-eyebrow::before{content:'';width:28px;height:1.5px;background:var(--sky)}
+.hero-label{display:inline-block;background:var(--red);color:white;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:4px 12px;border-radius:3px;margin-bottom:20px;text-transform:uppercase}
+.hero-h1{font-family:var(--display);font-size:clamp(28px,4vw,48px);font-weight:900;color:white;line-height:1.15;margin-bottom:20px;letter-spacing:-.5px}
+.hero-h1 .sky{color:var(--sky)}
+.hero-h1 .pink{color:#F9A8D4}
+.hero-h1 .green{color:#6EE7B7}
+.hero-deck{font-size:16px;color:rgba(255,255,255,.72);max-width:680px;line-height:1.75;margin-bottom:32px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.btn-primary{background:var(--red);color:white;font-size:13px;font-weight:700;padding:13px 28px;border-radius:40px;text-decoration:none;letter-spacing:.3px;transition:all .2s}
+.btn-primary:hover{background:#dc2626;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:white;font-size:13px;font-weight:500;padding:13px 24px;border-radius:40px;text-decoration:none;border:1.5px solid rgba(255,255,255,.2);transition:all .2s}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.hero-note{font-size:11.5px;color:rgba(255,255,255,.38)}
+
+/* ── PILLARS BAR ── */
+.pillars-bar{background:rgba(255,255,255,.04);border-top:1px solid rgba(255,255,255,.08);display:grid;grid-template-columns:repeat(6,1fr);max-width:900px;margin:40px auto 0}
+.pillar{padding:16px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.07)}
+.pillar:last-child{border-right:none}
+.p-icon{font-size:20px;margin-bottom:5px}
+.p-name{font-size:10.5px;font-weight:700;color:white;line-height:1.3;margin-bottom:3px}
+.p-name.pink{color:#F9A8D4}
+.p-name.green{color:#86EFAC}
+.p-stat{font-size:10px;color:rgba(255,255,255,.4)}
+.new-pill{background:var(--gold);color:#431407;font-size:9px;font-weight:800;padding:1px 6px;border-radius:10px;display:inline-block;margin-left:3px;vertical-align:middle}
+
+/* ── CONTAINER ── */
+.container{max-width:900px;margin:0 auto;padding:0 40px}
+
+/* ── SECTION HEADINGS ── */
+.section{padding:60px 0 20px}
+.section-tag{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:2.5px;color:var(--blue);text-transform:uppercase;margin-bottom:14px}
+.section-tag::before{content:'';width:20px;height:2px;background:var(--sky)}
+.section-h{font-family:var(--display);font-size:clamp(24px,3vw,34px);font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:16px;letter-spacing:-.3px}
+.section-h .sky{color:var(--sky)}
+.section-h .pink{color:var(--pink)}
+.section-h .teal{color:var(--teal)}
+.section-lead{font-size:15px;color:var(--gray);max-width:660px;line-height:1.75;margin-bottom:40px}
+
+/* ── PRESS RELEASE ── */
+.pr-wrapper{background:white;border-radius:16px;border:1px solid var(--light-border);overflow:hidden;margin-bottom:20px}
+.pr-header{background:var(--navy);padding:32px 40px 28px;position:relative}
+.pr-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--sky),var(--blue),var(--pink),var(--teal))}
+.pr-org{font-size:11px;letter-spacing:3px;color:var(--sky);text-transform:uppercase;margin-bottom:8px}
+.pr-contacts{display:flex;gap:20px;flex-wrap:wrap;margin-top:10px}
+.pr-contact{font-size:11.5px;color:rgba(255,255,255,.5)}
+.pr-contact span{color:rgba(255,255,255,.85)}
+.pr-for-release{display:inline-block;background:var(--red);color:white;font-size:10.5px;font-weight:700;letter-spacing:1.5px;padding:4px 12px;border-radius:3px;margin-bottom:16px;text-transform:uppercase}
+.pr-headline{font-family:var(--display);font-size:clamp(18px,2.8vw,28px);font-weight:900;color:white;line-height:1.25;margin-bottom:10px}
+.pr-subhead{font-size:13.5px;color:rgba(255,255,255,.6);font-style:italic;line-height:1.6}
+
+.pr-body{padding:40px}
+.pr-date{font-size:13.5px;margin-bottom:20px;line-height:1.75;color:var(--navy)}
+.pr-date strong{color:var(--blue)}
+.pr-date .p-pink{color:var(--pink);font-weight:600}
+.pr-date .p-teal{color:var(--teal);font-weight:600}
+
+.pr-section-h{font-family:var(--display);font-size:20px;font-weight:700;color:var(--blue);margin:32px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--light-border)}
+.pr-section-h.pink{color:var(--pink);border-color:var(--pink-light)}
+.pr-section-h.teal{color:var(--teal);border-color:var(--teal-light)}
+.pr-p{font-size:14px;line-height:1.8;color:#334155;margin-bottom:14px}
+.pr-p strong{color:var(--navy)}
+.pr-p .hi-pink{color:var(--pink);font-weight:600}
+.pr-p .hi-teal{color:var(--teal);font-weight:600}
+.pr-p .hi-blue{color:var(--blue);font-weight:600}
+.pr-p .hi-red{color:var(--red);font-weight:700}
+
+.pr-sub-h{font-size:14.5px;font-weight:700;color:var(--navy);margin:20px 0 8px}
+.pr-sub-h.pink{color:var(--pink)}
+.pr-sub-h.teal{color:var(--teal)}
+
+.pr-bullets{list-style:none;margin:0 0 16px 0;padding:0}
+.pr-bullets li{font-size:13.5px;color:#334155;line-height:1.75;padding:5px 0 5px 22px;position:relative}
+.pr-bullets li::before{content:'';position:absolute;left:0;top:14px;width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.pr-bullets li strong{color:var(--navy)}
+.pr-bullets.pink li::before{background:var(--pink)}
+.pr-bullets.teal li::before{background:var(--teal)}
+
+.pr-quote{border-left:4px solid var(--sky);background:#f8fbff;border-radius:0 10px 10px 0;padding:18px 24px;margin:20px 0}
+.pr-quote.pink{border-color:var(--pink);background:var(--pink-light)}
+.pr-quote.teal{border-color:var(--teal);background:var(--teal-light)}
+.pr-quote p{font-size:14px;line-height:1.75;color:#334155;font-style:italic;margin-bottom:8px}
+.pr-quote cite{font-size:12px;font-weight:700;color:var(--blue);font-style:normal}
+.pr-quote.pink cite{color:var(--pink)}
+.pr-quote.teal cite{color:var(--teal)}
+
+.pr-table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:13.5px}
+.pr-table th{background:var(--navy);color:white;padding:10px 14px;text-align:left;font-weight:600;font-size:12px;letter-spacing:.5px}
+.pr-table td{padding:10px 14px;border-bottom:1px solid var(--light-border);color:#334155;vertical-align:top}
+.pr-table tr:nth-child(even) td{background:#f8fbff}
+.pr-table td strong{color:var(--blue)}
+
+.pr-steps{counter-reset:steps;list-style:none;margin:0 0 16px;padding:0}
+.pr-steps li{counter-increment:steps;padding:10px 0 10px 48px;position:relative;border-bottom:1px solid var(--light-border);font-size:14px;color:#334155}
+.pr-steps li:last-child{border-bottom:none}
+.pr-steps li::before{content:counter(steps);position:absolute;left:0;top:8px;width:28px;height:28px;border-radius:50%;background:var(--sky);color:white;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
+
+.pr-footer-bar{background:var(--navy);padding:24px 40px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pr-footer-item .label{font-size:10px;letter-spacing:2px;color:var(--sky);text-transform:uppercase;margin-bottom:5px}
+.pr-footer-item .val{font-size:13px;color:rgba(255,255,255,.8)}
+.pr-hash{text-align:center;padding:16px;background:var(--navy);color:rgba(255,255,255,.4);font-size:18px;letter-spacing:8px;border-top:1px solid rgba(255,255,255,.08)}
+
+/* ── PROMO CARDS ── */
+.promo-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:40px}
+.promo-card{background:white;border-radius:14px;border:1.5px solid var(--light-border);overflow:hidden;transition:box-shadow .2s}
+.promo-card:hover{box-shadow:0 8px 32px rgba(0,119,190,.1)}
+.card-accent{height:4px;width:100%}
+.card-accent.navy{background:var(--navy)}
+.card-accent.blue{background:linear-gradient(90deg,var(--sky),var(--blue))}
+.card-accent.pink{background:linear-gradient(90deg,#F9A8D4,var(--pink))}
+.card-accent.teal{background:linear-gradient(90deg,#6EE7B7,var(--teal))}
+.card-accent.red{background:var(--red)}
+.card-accent.purple{background:linear-gradient(90deg,#A78BFA,#7C3AED)}
+.card-accent.sky{background:linear-gradient(90deg,var(--sky),#0077be)}
+.card-inner{padding:24px 28px}
+.card-meta{display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.card-tag{font-size:10px;font-weight:700;letter-spacing:.8px;padding:3px 10px;border-radius:20px;text-transform:uppercase}
+.tag-hero{background:#dbeafe;color:#1e40af}
+.tag-women{background:#fce7f3;color:#9d174d}
+.tag-equity{background:var(--teal-light);color:var(--teal)}
+.tag-banner{background:#d1fae5;color:#065f46}
+.tag-email{background:#fef3c7;color:#92400e}
+.tag-social{background:#ede9fe;color:#4c1d95}
+.tag-popup{background:#fce7f3;color:#9d174d}
+.tag-footer{background:#fee2e2;color:#991b1b}
+.tag-new{background:var(--gold);color:#431407}
+.card-placement{font-size:11px;color:var(--gray);font-style:italic}
+.card-title{font-family:var(--display);font-size:18px;font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:8px}
+.card-body{font-size:13.5px;color:#475569;line-height:1.75;margin-bottom:16px}
+.card-body .hi-pink{color:var(--pink);font-weight:600}
+.card-body .hi-teal{color:var(--teal);font-weight:600}
+.card-body .hi-blue{color:var(--blue);font-weight:600}
+.card-body .hi-red{color:var(--red);font-weight:600}
+.card-cta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--light-border)}
+.cta-pill{font-size:12px;font-weight:700;padding:8px 20px;border-radius:30px;text-decoration:none;display:inline-block;transition:all .2s}
+.cta-pill.blue{background:linear-gradient(135deg,var(--sky),var(--blue));color:white}
+.cta-pill.blue:hover{opacity:.88}
+.cta-pill.pink{background:linear-gradient(135deg,#F9A8D4,var(--pink));color:white}
+.cta-pill.teal{background:linear-gradient(135deg,#6EE7B7,var(--teal));color:white}
+.cta-pill.red{background:var(--red);color:white}
+.cta-place{font-size:11.5px;color:var(--gray);font-style:italic}
+
+/* ── TIERS GRID ── */
+.tiers-section{background:white;border-radius:14px;border:1px solid var(--light-border);padding:32px;margin-bottom:40px}
+.tiers-h{font-family:var(--display);font-size:20px;font-weight:700;color:var(--navy);margin-bottom:20px}
+.tiers-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tier{background:var(--off-white);border-radius:10px;padding:16px 18px;border:1.5px solid var(--light-border)}
+.tier .amt{font-family:var(--display);font-size:28px;font-weight:900;color:var(--blue)}
+.tier .tname{font-size:12px;font-weight:700;color:var(--navy);margin:4px 0;text-transform:uppercase;letter-spacing:.5px}
+.tier .tdesc{font-size:12px;color:var(--gray);line-height:1.5}
+
+/* ── STATS BAR ── */
+.stats-band{background:linear-gradient(135deg,var(--navy),#0d3460);border-radius:14px;padding:28px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px;text-align:center}
+.stat .n{font-family:var(--display);font-size:30px;font-weight:900;color:var(--sky)}
+.stat .l{font-size:11px;color:rgba(255,255,255,.6);line-height:1.4;margin-top:4px}
+
+/* ── DONATE BANNER ── */
+.donate-banner{background:linear-gradient(135deg,#0a1e3c 0%,#0d4a82 50%,#1CB5E0 100%);border-radius:16px;padding:48px 40px;text-align:center;margin-bottom:60px;position:relative;overflow:hidden}
+.donate-banner::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(255,255,255,.06);pointer-events:none}
+.donate-banner::after{content:'';position:absolute;bottom:-60px;left:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.06);pointer-events:none}
+.donate-banner h2{font-family:var(--display);font-size:clamp(22px,3vw,32px);font-weight:900;color:white;margin-bottom:12px;position:relative}
+.donate-banner p{font-size:14.5px;color:rgba(255,255,255,.72);max-width:560px;margin:0 auto 28px;line-height:1.75;position:relative}
+.donate-banner .btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative;margin-bottom:12px}
+.donate-banner .note{font-size:11px;color:rgba(255,255,255,.35);position:relative}
+
+/* ── FOOTER ── */
+.site-footer{background:var(--navy);padding:32px 40px;text-align:center}
+.site-footer .logo-text{font-family:var(--display);font-size:20px;font-weight:700;color:white;margin-bottom:8px}
+.site-footer .tagline{font-size:12px;color:rgba(255,255,255,.45);margin-bottom:16px}
+.site-footer .links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;font-size:12px}
+.site-footer .links a{color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s}
+.site-footer .links a:hover{color:var(--sky)}
+.site-footer .copy{font-size:11px;color:rgba(255,255,255,.25);margin-top:16px}
+
+/* ── PRINT ── */
+@media print{
+  .site-nav,.nav-links,.hero-ctas,.donate-banner,.card-cta-row,.site-footer{display:block}
+  body{background:white}
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width:640px){
+  .container{padding:0 20px}
+  .hero{padding:50px 20px 40px}
+  .pillars-bar{grid-template-columns:repeat(3,1fr)}
+  .pr-body{padding:24px}
+  .pr-footer-bar{grid-template-columns:1fr}
+  .tiers-grid{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .promo-grid{grid-template-columns:1fr}
+  .site-nav .nav-links{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav class="site-nav">
+  <a class="nav-logo" href="https://cardioaiinstitute.com" target="_blank">
+    <div class="circle">
+      <svg viewBox="0 0 28 28" fill="none">
+        <ellipse cx="14" cy="14" rx="10" ry="3.5" stroke="#a8d5e2" stroke-width="1.4"/>
+        <ellipse cx="14" cy="14" rx="10" ry="3.5" stroke="#a8d5e2" stroke-width="1.4" transform="rotate(60 14 14)"/>
+        <ellipse cx="14" cy="14" rx="10" ry="3.5" stroke="#a8d5e2" stroke-width="1.4" transform="rotate(120 14 14)"/>
+        <path d="M14 20C10.5 17,7 14.5,7 12c0-2,1.5-3.5,3.5-3.5C12 8.5,13 9.2,14 10.2c1-1,2-1.7,3.5-1.7C19.5 8.5,21 10,21 12c0 2.5-3.5 5-7 8Z" fill="#ef4444"/>
+        <path d="M9 13.5l2 0 1-2 1.5 4 1-3L15.5 13.5l2 0" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </div>
+    <span>Cardio AI Institute</span>
+  </a>
+
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-links" id="nav-links">
+
+    <!-- Press Release dropdown -->
+    <div class="nav-item" id="ni-press">
+      <button class="nav-btn" onclick="toggleNav('ni-press')">
+        Press Release <span class="nav-chevron">▾</span>
+      </button>
+      <div class="nav-dropdown">
+        <span class="dd-label">This Page</span>
+        <a class="dd-link" href="#press-release">
+          <div class="dd-ico blue">📄</div>
+          <div class="dd-text"><span class="t">Full Press Release</span><span class="s">Expanded campaign announcement</span></div>
+        </a>
+        <a class="dd-link" href="#promo-messages">
+          <div class="dd-ico blue">📢</div>
+          <div class="dd-text"><span class="t">Promotional Messages</span><span class="s">8 ready-to-publish web messages</span></div>
+        </a>
+        <div class="dd-divider"></div>
+        <span class="dd-label">External Press</span>
+        <a class="dd-link" href="https://cardioailive.com/press-release" target="_blank">
+          <div class="dd-ico gold">🗞️</div>
+          <div class="dd-text"><span class="t">Press & Media Hub</span><span class="s">cardioailive.com/press-release</span></div>
+        </a>
+        <a class="dd-link" href="https://cardioailive.com/blog" target="_blank">
+          <div class="dd-ico gold">✍️</div>
+          <div class="dd-text"><span class="t">Blog & News</span><span class="s">Latest from Cardio AI</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Programs dropdown -->
+    <div class="nav-item" id="ni-programs">
+      <button class="nav-btn" onclick="toggleNav('ni-programs')">
+        Programs <span class="nav-chevron">▾</span>
+      </button>
+      <div class="nav-dropdown mega">
+        <div>
+          <span class="dd-label">Leadership Program</span>
+          <a class="dd-link" href="https://cardioai-leadership-program-overvie.vercel.app/" target="_blank">
+            <div class="dd-ico blue">🎓</div>
+            <div class="dd-text"><span class="t">CAILP Overview</span><span class="s">Cardio AI Leadership Program</span></div>
+          </a>
+          <a class="dd-link" href="https://cardioai-leadership-program.vercel.app/" target="_blank">
+            <div class="dd-ico blue">✅</div>
+            <div class="dd-text"><span class="t">Apply to CAILP</span><span class="s">Submit your application now</span></div>
+          </a>
+          <a class="dd-link" href="https://cai-brochure.vercel.app/" target="_blank">
+            <div class="dd-ico blue">📋</div>
+            <div class="dd-text"><span class="t">Program Brochure</span><span class="s">Download full program details</span></div>
+          </a>
+          <a class="dd-link" href="https://excellent-education.vercel.app/" target="_blank">
+            <div class="dd-ico blue">📚</div>
+            <div class="dd-text"><span class="t">AI Education</span><span class="s">Courses & learning resources</span></div>
+          </a>
+        </div>
+        <div>
+          <span class="dd-label">Women's Health</span>
+          <a class="dd-link" href="https://cardio-ai-womens-cvd-health.vercel.app/" target="_blank">
+            <div class="dd-ico pink">💝</div>
+            <div class="dd-text"><span class="t">Women's Health Platform</span><span class="s">AI-powered obstetrics cardiology</span></div>
+          </a>
+          <a class="dd-link" href="https://cardioai-womens-cvd.vercel.app/" target="_blank">
+            <div class="dd-ico pink">🫀</div>
+            <div class="dd-text"><span class="t">Launch Platform</span><span class="s">CVD monitoring & diagnostics</span></div>
+          </a>
+          <a class="dd-link" href="https://cardioai-womens-cvd.vercel.app/?focus=obstetric" target="_blank">
+            <div class="dd-ico pink">🤰</div>
+            <div class="dd-text"><span class="t">Obstetrics Cardiology</span><span class="s">Pregnancy & postpartum care</span></div>
+          </a>
+          <a class="dd-link" href="https://cardioai-womens-cvd.vercel.app/?focus=postpartum" target="_blank">
+            <div class="dd-ico pink">👶</div>
+            <div class="dd-text"><span class="t">Postpartum Monitoring</span><span class="s">6–12 week surveillance</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Research dropdown -->
+    <div class="nav-item" id="ni-research">
+      <button class="nav-btn" onclick="toggleNav('ni-research')">
+        Research <span class="nav-chevron">▾</span>
+      </button>
+      <div class="nav-dropdown mega">
+        <div>
+          <span class="dd-label">Research Areas</span>
+          <a class="dd-link" href="https://research-innovation.vercel.app/" target="_blank">
+            <div class="dd-ico blue">🔬</div>
+            <div class="dd-text"><span class="t">Research Overview</span><span class="s">Pioneering AI cardiovascular R&D</span></div>
+          </a>
+          <a class="dd-link" href="https://ai-cardiac-imaging.vercel.app/" target="_blank">
+            <div class="dd-ico blue">🫀</div>
+            <div class="dd-text"><span class="t">AI Cardiac Imaging</span><span class="s">Advanced imaging diagnostics</span></div>
+          </a>
+          <a class="dd-link" href="https://ai-risk-strastification.vercel.app/" target="_blank">
+            <div class="dd-ico blue">📊</div>
+            <div class="dd-text"><span class="t">Predictive Analytics</span><span class="s">Risk stratification models</span></div>
+          </a>
+          <a class="dd-link" href="https://iomt-wearables.vercel.app/" target="_blank">
+            <div class="dd-ico blue">⌚</div>
+            <div class="dd-text"><span class="t">Wearables & IoMT</span><span class="s">Connected device monitoring</span></div>
+          </a>
+        </div>
+        <div>
+          <span class="dd-label">Tools & Portals</span>
+          <a class="dd-link" href="https://research-portal-seven.vercel.app/" target="_blank">
+            <div class="dd-ico teal">🖥️</div>
+            <div class="dd-text"><span class="t">Research Portal</span><span class="s">Access research database</span></div>
+          </a>
+          <a class="dd-link" href="https://precision-medicine-kappa.vercel.app/" target="_blank">
+            <div class="dd-ico teal">🧬</div>
+            <div class="dd-text"><span class="t">Digital Twins</span><span class="s">Precision medicine models</span></div>
+          </a>
+          <a class="dd-link" href="https://tech-innovation-psi.vercel.app/" target="_blank">
+            <div class="dd-ico teal">💡</div>
+            <div class="dd-text"><span class="t">Technology Innovation</span><span class="s">Deployed AI solutions</span></div>
+          </a>
+          <a class="dd-link" href="https://research-impact-bay.vercel.app/" target="_blank">
+            <div class="dd-ico teal">📈</div>
+            <div class="dd-text"><span class="t">Research Impact</span><span class="s">Outcomes & publications</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- About dropdown -->
+    <div class="nav-item" id="ni-about">
+      <button class="nav-btn" onclick="toggleNav('ni-about')">
+        About <span class="nav-chevron">▾</span>
+      </button>
+      <div class="nav-dropdown">
+        <span class="dd-label">Institute</span>
+        <a class="dd-link" href="https://cai-about.vercel.app/" target="_blank">
+          <div class="dd-ico blue">🏛️</div>
+          <div class="dd-text"><span class="t">About Us</span><span class="t">Mission, vision & leadership</span></div>
+        </a>
+        <a class="dd-link" href="https://partnership-form-theta.vercel.app/" target="_blank">
+          <div class="dd-ico blue">🤝</div>
+          <div class="dd-text"><span class="t">Partners</span><span class="s">Global institutional partners</span></div>
+        </a>
+        <a class="dd-link" href="https://cardioia-all-careers.vercel.app/" target="_blank">
+          <div class="dd-ico blue">💼</div>
+          <div class="dd-text"><span class="t">Careers</span><span class="s">Join our team</span></div>
+        </a>
+        <div class="dd-divider"></div>
+        <span class="dd-label">Resources</span>
+        <a class="dd-link" href="https://cai-executive-summary.vercel.app/" target="_blank">
+          <div class="dd-ico gold">📑</div>
+          <div class="dd-text"><span class="t">Executive Summary</span><span class="s">Institute overview document</span></div>
+        </a>
+        <a class="dd-link" href="https://calendly.com/tonywell-cardioailive/business-executives" target="_blank">
+          <div class="dd-ico gold">📅</div>
+          <div class="dd-text"><span class="t">Schedule a Call</span><span class="s">Meet with our leadership</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Donate CTA -->
+    <div class="nav-item">
+      <a class="nav-btn nav-cta" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Now</a>
+    </div>
+
+  </div>
+</nav>
+
+<script>
+function toggleNav(id) {
+  const item = document.getElementById(id);
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.nav-item')) {
+    document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('open'));
+  }
+});
+document.getElementById('hamburger').addEventListener('click', function() {
+  document.getElementById('nav-links').classList.toggle('mobile-open');
+});
+</script>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Cardio AI Institute · Global Institute · March 2026</div>
+    <div class="hero-label">For Immediate Release</div>
+    <h1 class="hero-h1">
+      Six pillars. One mission.<br>
+      <span class="sky">Smarter</span> hearts. <span class="pink">Healthier women.</span><br>
+      <span class="green">Equitable care for all.</span>
+    </h1>
+    <p class="hero-deck">The Cardio AI Institute launches its expanded "Donate to Save Lives" campaign — now including dedicated pillars for Women's Cardiovascular Health and Democratization of Care to Underserved Communities. 100% of every donation reaches the mission via Zeffy.</p>
+    <div class="hero-ctas">
+      <a class="btn-primary" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Now — 100% to the Mission</a>
+      <a class="btn-ghost" href="https://cardio-ai-womens-cvd-health.vercel.app/" target="_blank">Women's Health Platform</a>
+      <a class="btn-ghost" href="#press-release" onclick="document.getElementById('press-release').scrollIntoView({behavior:'smooth'});return false;">Read Full Press Release</a>
+    </div>
+    <p class="hero-note">Powered by Zeffy · Zero platform fees · One-time or monthly · cardioaiinstitute.com</p>
+    <!-- 6 Pillars Dynamic -->
+    <div class="pillars-bar" id="pillars-bar">
+      <div class="pillar" data-pillar="0"><div class="p-icon">🎓</div><div class="p-name">AI Education</div><div class="p-stat">500+ leaders</div></div>
+      <div class="pillar" data-pillar="1"><div class="p-icon">🔬</div><div class="p-name">Research & Dev</div><div class="p-stat">50+ publications</div></div>
+      <div class="pillar" data-pillar="2"><div class="p-icon">💡</div><div class="p-name">Tech Innovation</div><div class="p-stat">10+ AI solutions</div></div>
+      <div class="pillar" data-pillar="3"><div class="p-icon">🌍</div><div class="p-name">Global Outreach</div><div class="p-stat">30+ partners</div></div>
+      <div class="pillar" data-pillar="4"><div class="p-icon">💝</div><div class="p-name pink">Women's Health</div><div class="p-stat">500K pregnancies by 2030</div></div>
+      <div class="pillar" data-pillar="5"><div class="p-icon">🤝</div><div class="p-name green">Democratize Care</div><div class="p-stat">Underserved communities</div></div>
+    </div>
+
+    <!-- Pillar Detail Popup -->
+    <div id="pillar-detail" style="display:none;margin-top:0;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:20px 24px;max-width:900px;margin-left:auto;margin-right:auto;animation:fadeIn .25s ease;position:relative;">
+      <button onclick="closePillar()" style="position:absolute;top:12px;right:16px;background:rgba(255,255,255,.1);border:none;color:white;font-size:16px;width:28px;height:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;">✕</button>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+        <span id="pd-icon" style="font-size:28px;"></span>
+        <div>
+          <div id="pd-title" style="font-size:15px;font-weight:700;color:white;line-height:1.2;"></div>
+          <div id="pd-badge" style="margin-top:4px;"></div>
+        </div>
+      </div>
+      <div id="pd-body" style="font-size:13px;color:rgba(255,255,255,.75);line-height:1.75;"></div>
+      <div id="pd-stats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;"></div>
+    </div>
+
+    <style>
+    @keyframes fadeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+    .pillar{cursor:pointer;transition:background .2s,transform .15s;}
+    .pillar:hover{background:rgba(255,255,255,.08);transform:translateY(-2px);}
+    .pillar.active{background:rgba(28,181,224,.15);border-bottom:2px solid var(--sky);}
+    </style>
+
+    <script>
+    var pillarData = [
+      {
+        icon:'🎓',title:'AI Education & Healthcare Leader Training',
+        badge:'',color:'var(--sky)',
+        body:'World-class training programs equipping 500+ targeted healthcare leaders globally with cutting-edge AI knowledge in cardiovascular medicine. Includes the flagship Cardio AI Leadership Program (CAILP) and free education tracks for workers in low- and middle-income countries.',
+        stats:[{n:'500+',l:'Leaders targeted'},{n:'30+',l:'Countries reached'},{n:'CAILP',l:'Flagship program'}]
+      },
+      {
+        icon:'🔬',title:'Research & Development',
+        badge:'',color:'var(--sky)',
+        body:'Pioneering AI research advancing cardiac imaging, predictive analytics, risk stratification, wearables, and IoMT technologies. Targeting 50+ peer-reviewed publications and 10+ deployed AI solutions that directly improve patient outcomes worldwide.',
+        stats:[{n:'50+',l:'Publications targeted'},{n:'10+',l:'AI solutions deployed'},{n:'IoMT',l:'Wearables & devices'}]
+      },
+      {
+        icon:'💡',title:'Technology Innovation',
+        badge:'',color:'var(--sky)',
+        body:'Development and deployment of AI-powered cardiovascular solutions including digital twin models, predictive risk engines, and real-time wearable monitoring — driving clinical efficiency and improving patient outcomes across global health systems.',
+        stats:[{n:'Digital',l:'Twin models'},{n:'Real-time',l:'Wearable monitoring'},{n:'EHR',l:'Epic · Cerner · Allscripts'}]
+      },
+      {
+        icon:'🌍',title:'Global Outreach & Partnerships',
+        badge:'',color:'var(--sky)',
+        body:'Building a network of 30+ global institutional partners — including medical schools, health ministries, academic hospitals, and research centers — to ensure AI-driven cardiac care reaches every region of the world.',
+        stats:[{n:'30+',l:'Global partners'},{n:'30+',l:'Countries'},{n:'Gov',l:'Health ministry ties'}]
+      },
+      {
+        icon:'💝',title:'Women\'s Cardiovascular Health Platform',
+        badge:'',color:'#F9A8D4',
+        body:'Gender-specific AI trained on 500,000+ female patient records. Real-time obstetrics monitoring through all trimesters and 6–12 weeks postpartum. Targeting 40–60% reduction in pregnancy-related CVD emergencies and 40% reduction in maternal CVD mortality by 2030.',
+        stats:[{n:'500K+',l:'Pregnancies monitored by 2030'},{n:'50%',l:'Women misdiagnosed today'},{n:'>90%',l:'Detection accuracy'}]
+      },
+      {
+        icon:'🤝',title:'Democratization of Care',
+        badge:'',color:'#6EE7B7',
+        body:'AI cardiac screening tools deployed in community health centers, FQHCs, and rural clinics. Medicaid-aligned programs covering 40% of U.S. births. Free AI cardiovascular education for healthcare workers in low- and middle-income countries. Bias reduction ensuring tools serve all populations equitably.',
+        stats:[{n:'40%',l:'US births via Medicaid'},{n:'Free',l:'Education in LMICs'},{n:'FQHCs',l:'Community clinics targeted'}]
+      }
+    ];
+
+    var activePillar = -1;
+
+    document.querySelectorAll('.pillar[data-pillar]').forEach(function(el){
+      el.addEventListener('click', function(){
+        var idx = parseInt(el.getAttribute('data-pillar'));
+        if(activePillar === idx){ closePillar(); return; }
+        activePillar = idx;
+        document.querySelectorAll('.pillar').forEach(function(p){ p.classList.remove('active'); });
+        el.classList.add('active');
+        var d = pillarData[idx];
+        document.getElementById('pd-icon').textContent = d.icon;
+        document.getElementById('pd-title').textContent = d.title;
+        var badge = document.getElementById('pd-badge');
+        badge.innerHTML = d.badge ? '<span style="background:var(--gold);color:#431407;font-size:9px;font-weight:800;padding:2px 8px;border-radius:10px;">'+d.badge+'</span>' : '';
+        document.getElementById('pd-body').textContent = d.body;
+        var statsEl = document.getElementById('pd-stats');
+        statsEl.innerHTML = d.stats.map(function(s){
+          return '<div style="background:rgba(255,255,255,.06);border-radius:8px;padding:10px 12px;text-align:center;"><div style="font-size:16px;font-weight:700;color:'+d.color+';">'+s.n+'</div><div style="font-size:10px;color:rgba(255,255,255,.5);margin-top:3px;line-height:1.4;">'+s.l+'</div></div>';
+        }).join('');
+        var detail = document.getElementById('pillar-detail');
+        detail.style.display = 'block';
+        detail.scrollIntoView({behavior:'smooth',block:'nearest'});
+      });
+    });
+
+    function closePillar(){
+      activePillar = -1;
+      document.getElementById('pillar-detail').style.display='none';
+      document.querySelectorAll('.pillar').forEach(function(p){ p.classList.remove('active'); });
+    }
+    </script>
+  </div>
+</section>
+
+<!-- ── PRESS RELEASE ── -->
+<section class="section" id="press-release">
+  <div class="container">
+    <div class="section-tag">Official Press Release</div>
+    <h2 class="section-h">Full press release</h2>
+
+    <div class="pr-wrapper">
+
+      <!-- PR Header -->
+      <div class="pr-header">
+        <div class="pr-org">Cardio AI Institute · Global Institute</div>
+        <div class="pr-for-release">For Immediate Release</div>
+        <h2 class="pr-headline">Cardio AI Institute Expands "Donate to Save Lives" Campaign with New Pillars for Women's Cardiovascular Health and Democratization of Care to Underserved Communities</h2>
+        <p class="pr-subhead"><em>Six-pillar mission now encompasses gender-specific AI diagnostics, obstetrics cardiology, and equitable cardiac care for all — 100% of donations reach the mission via Zeffy</em></p>
+        <div class="pr-contacts">
+          <span class="pr-contact"><span>Contact:</span> Cardio AI Institute Communications</span>
+          <span class="pr-contact"><span>Email:</span> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c8a1a6aea788aba9baaca1a7a9a1a1a6bbbca1bcbdbcade6aba7a5">[email&#160;protected]</a></span>
+          <span class="pr-contact"><span>Phone:</span> +1 (614) 967-8728</span>
+          <span class="pr-contact"><span>Web:</span> cardioaiinstitute.com</span>
+        </div>
+      </div>
+
+      <!-- PR Body -->
+      <div class="pr-body">
+
+        <p class="pr-p"><strong>DUBLIN, OHIO — March 17, 2026 —</strong> The Cardio AI Institute, a nonprofit global leader in artificial intelligence and cardiovascular medicine, today announced a significant expansion of its public fundraising campaign, <strong>"Donate to Save Lives,"</strong> to include two transformative new mission pillars: a dedicated <span class="hi-pink">Women's Cardiovascular Health Platform</span> and a bold commitment to the <span class="hi-teal">Democratization of Cardiac Care for Underserved Communities.</span> All campaign donations are processed through Zeffy, ensuring <span class="hi-red">100% of every gift reaches its intended mission.</span></p>
+
+        <p class="pr-p">Cardiovascular disease remains the world's #1 cause of death — claiming an estimated 17.9 million lives annually. Yet two populations carry a disproportionate and largely invisible burden: women, who face a 50% misdiagnosis rate for heart attacks and represent the leading cause of maternal mortality from cardiac complications; and underserved communities worldwide, who lack access to the diagnostic tools and trained specialists that could save their lives.</p>
+
+        <div class="pr-quote">
+          <p>"Every heartbeat deserves a smarter future — and that means every heartbeat, regardless of gender, geography, or income. These two new pillars are not additions to our mission. They are the heart of it."</p>
+          <cite>— Leadership, Cardio AI Institute</cite>
+        </div>
+
+        <!-- Six Pillars -->
+        <h3 class="pr-section-h">The Six Pillars of the Donate to Save Lives Campaign</h3>
+        <p class="pr-p">Donor contributions support six interconnected pillars of impact:</p>
+
+        <div class="pr-sub-h">Pillar 1 — AI Education & Healthcare Leader Training</div>
+        <p class="pr-p">World-class training programs equipping 500+ targeted healthcare leaders globally with cutting-edge AI knowledge in cardiovascular medicine, including the Institute's flagship <strong>Cardio AI Leadership Program (CAILP).</strong></p>
+
+        <div class="pr-sub-h">Pillar 2 — Research & Development</div>
+        <p class="pr-p">Pioneering AI research advancing cardiac imaging, predictive analytics, risk stratification, wearables, and IoMT technologies — targeting <strong>50+ peer-reviewed publications</strong> and <strong>10+ deployed AI solutions.</strong></p>
+
+        <div class="pr-sub-h">Pillar 3 — Technology Innovation</div>
+        <p class="pr-p">Development and deployment of AI-powered cardiovascular solutions including digital twin models, predictive risk engines, and real-time wearable monitoring — driving clinical efficiency and improving patient outcomes worldwide.</p>
+
+        <div class="pr-sub-h">Pillar 4 — Global Outreach & Partnerships</div>
+        <p class="pr-p">Building a network of <strong>30+ global institutional partners</strong> — including medical schools, health ministries, academic hospitals, and research centers — to ensure AI-driven cardiac care reaches every region of the world.</p>
+
+        <!-- Pillar 5 Women's Health -->
+        <div class="pr-sub-h pink">Pillar 5 — Women's Cardiovascular Health Platform</div>
+        <p class="pr-p">Despite being the #1 killer of women — more deadly than all cancers combined — cardiovascular disease in women remains dramatically underdiagnosed and undertreated. The Cardio AI Institute has launched a dedicated Women's Cardiovascular Health Platform to address this <strong>$500 billion market opportunity</strong> through gender-specific AI.</p>
+
+        <ul class="pr-bullets pink">
+          <li><strong>Gender-specific AI algorithms</strong> trained on 500,000+ female patient records to detect atypical symptoms including fatigue, nausea, and jaw pain</li>
+          <li><strong>Obstetrics cardiology integration</strong> — real-time monitoring through all trimesters and 6–12 weeks postpartum, integrated with Epic, Cerner, and Allscripts EHR systems</li>
+          <li><strong>Early detection</strong> of peripartum cardiomyopathy, preeclampsia, gestational arrhythmias, pregnancy-induced hypertension, and aortic dissection risk</li>
+          <li><strong>Clinical outcomes:</strong> 40–60% reduction in pregnancy-related cardiovascular emergencies, 70% reduction in postpartum readmissions, and >90% accuracy in complication detection</li>
+          <li><strong>2030 Vision:</strong> 500,000+ pregnancies monitored annually, 10,000+ complications prevented, 40% reduction in maternal CVD mortality, $2B+ in healthcare system savings</li>
+        </ul>
+
+        <div class="pr-quote pink">
+          <p>"Women represent 50% of the world's population, yet only 38% of cardiovascular clinical trial participants are women. The Cardio AI Institute is closing this gap — one algorithm, one diagnosis, one life at a time."</p>
+          <cite>— Cardio AI Institute Women's Health Initiative</cite>
+        </div>
+
+        <!-- Pillar 6 Democratization -->
+        <div class="pr-sub-h teal">Pillar 6 — Democratization of Care for Underserved Communities</div>
+        <p class="pr-p">Access to quality cardiovascular care should not be determined by zip code, income, or nationality. The Cardio AI Institute's Democratization of Care pillar is dedicated to making AI-powered cardiac diagnostics and education accessible to underserved and under-resourced communities across the United States and around the world.</p>
+
+        <ul class="pr-bullets teal">
+          <li><strong>Deployment of AI cardiac screening tools</strong> in community health centers, FQHCs, and rural clinics where specialist access is limited</li>
+          <li><strong>Medicaid-aligned programs</strong> working with health plans covering 40% of U.S. births to expand maternal cardiovascular monitoring in underserved populations</li>
+          <li><strong>Free AI cardiovascular education</strong> for healthcare workers in low- and middle-income countries through CAILP's global accessibility track</li>
+          <li><strong>Partnerships with ministries of health and academic centers</strong> to deliver hybrid education combining in-person workshops and digital learning at scale</li>
+          <li><strong>Bias reduction in AI algorithms</strong> ensuring tools are trained on diverse, representative datasets to serve all populations equitably</li>
+        </ul>
+
+        <div class="pr-quote teal">
+          <p>"The ability to scale AI-powered healthcare solutions to thousands or even millions of people has never been more within reach. This presents an unprecedented opportunity to revolutionize cardiovascular care — for everyone, everywhere."</p>
+          <cite>— Cardio AI Institute Democratization of Care Initiative</cite>
+        </div>
+
+        <!-- Giving Tiers -->
+        <h3 class="pr-section-h">Giving Tiers & Impact</h3>
+        <p class="pr-p">All donations are processed through <strong>Zeffy</strong> — a zero-fee fundraising platform. Campaign page: <strong>zeffy.com/en-US/donation-form/donate-to-save-lives-139</strong></p>
+
+        <table class="pr-table">
+          <thead><tr><th>Tier</th><th>Amount</th><th>Mission Impact</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Friend</strong></td><td>$25</td><td>Supports AI education resources and community health outreach</td></tr>
+            <tr><td><strong>Supporter</strong></td><td>$50</td><td>Funds AI research tools and women's health diagnostics programs</td></tr>
+            <tr><td><strong>Champion</strong></td><td>$100</td><td>Sponsors a healthcare leader's AI training — including in underserved regions</td></tr>
+            <tr><td><strong>Visionary</strong></td><td>$250</td><td>Accelerates Women's CVD platform deployment and democratization initiatives</td></tr>
+            <tr><td><strong>Custom Gift</strong></td><td>Any amount</td><td>Directed to the pillar of your choice — 100% mission impact guaranteed</td></tr>
+          </tbody>
+        </table>
+
+        <!-- How to Donate -->
+        <h3 class="pr-section-h">How to Donate</h3>
+        <ol class="pr-steps">
+          <li>Visit the campaign page: <strong>zeffy.com/en-US/donation-form/donate-to-save-lives-139</strong></li>
+          <li>Choose your giving tier or enter a custom amount</li>
+          <li>Select one-time or monthly giving frequency</li>
+          <li>Complete your secure donation — 100% reaches the mission, zero platform fees</li>
+        </ol>
+
+        <!-- About -->
+        <h3 class="pr-section-h">About Cardio AI Institute</h3>
+        <p class="pr-p">The Cardio AI Institute is a nonprofit public education organization at the intersection of artificial intelligence and cardiovascular medicine. Headquartered in Dublin, Ohio with operations in San Francisco, CA, the Institute delivers world-class education through CAILP, conducts pioneering research, deploys innovative AI technologies, and champions equitable cardiac care for all — including dedicated programs for women's cardiovascular health and underserved communities worldwide. With 30+ global partners, the Institute is shaping the future of cardiac care across more than 30 countries.</p>
+
+      </div><!-- /pr-body -->
+
+      <!-- PR Footer -->
+      <div class="pr-footer-bar">
+        <div class="pr-footer-item"><div class="label">Location</div><div class="val">Dublin, Ohio &amp; San Francisco, CA</div></div>
+        <div class="pr-footer-item"><div class="label">Website</div><div class="val">cardioaiinstitute.com</div></div>
+        <div class="pr-footer-item"><div class="label">Email</div><div class="val"><a href="mailto:info@cardioaiinstitute.com" style="color:rgba(255,255,255,.8);text-decoration:none;">info@cardioaiinstitute.com</a></div></div>
+        <div class="pr-footer-item"><div class="label">Phone</div><div class="val">+1 (614) 967-8728</div></div>
+      </div>
+      <div class="pr-hash">###</div>
+
+    </div><!-- /pr-wrapper -->
+  </div>
+</section>
+
+<!-- ── STATS BAND ── -->
+<div class="container">
+  <div class="stats-band">
+    <div class="stat"><div class="n">500+</div><div class="l">Healthcare leaders training targeted</div></div>
+    <div class="stat"><div class="n">50%</div><div class="l">Women misdiagnosed for heart attacks</div></div>
+    <div class="stat"><div class="n">30+</div><div class="l">Global partner nations</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Of donations reach the mission</div></div>
+  </div>
+</div>
+
+<!-- ── PROMOTIONAL MESSAGES ── -->
+<section class="section" id="promo-messages">
+  <div class="container">
+    <div class="section-tag">Website Content</div>
+    <h2 class="section-h">Promotional messages for <span class="sky">cardioaiinstitute.com</span></h2>
+    <p class="section-lead">Eight ready-to-publish promotional messages across all six mission pillars — including the new Women's Health and Democratization of Care pillars. Copy and embed directly into your site.</p>
+
+    <!-- Tiers -->
+    <div class="tiers-section">
+      <div class="tiers-h">Giving Tiers</div>
+      <div class="tiers-grid">
+        <div class="tier"><div class="amt">$25</div><div class="tname">Friend</div><div class="tdesc">AI education resources & community health outreach</div></div>
+        <div class="tier"><div class="amt">$50</div><div class="tname">Supporter</div><div class="tdesc">AI research tools & women's health diagnostics</div></div>
+        <div class="tier"><div class="amt">$100</div><div class="tname">Champion</div><div class="tdesc">Sponsors a healthcare leader in an underserved region</div></div>
+        <div class="tier"><div class="amt">$250</div><div class="tname">Visionary</div><div class="tdesc">Accelerates Women's CVD platform & equity programs</div></div>
+      </div>
+    </div>
+
+    <div class="promo-grid">
+
+      <!-- 1. Homepage Hero -->
+      <div class="promo-card">
+        <div class="card-accent navy"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-hero">Homepage Hero Banner</span><span class="card-placement">Placement: homepage · above the fold</span></div>
+          <h3 class="card-title">Heart disease is the world's #1 killer. We're changing that — for everyone.</h3>
+          <p class="card-body">The Cardio AI Institute is a global nonprofit advancing AI in cardiovascular medicine through six transformative pillars: education, research, technology, global outreach, <span class="hi-pink">women's cardiovascular health</span>, and <span class="hi-teal">democratized care for underserved communities</span>. Join our "Donate to Save Lives" campaign. <span class="hi-blue">100% of your gift reaches the mission</span> — zero fees via Zeffy.</p>
+          <div class="card-cta-row"><a class="cta-pill blue" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Now →</a><span class="cta-place">Homepage · hero section · above fold</span></div>
+        </div>
+      </div>
+
+      <!-- 2. Women's Health -->
+      <div class="promo-card">
+        <div class="card-accent pink"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-women">Women's Health Section</span><span class="card-placement">Placement: women's health page · research section</span></div>
+          <h3 class="card-title">CVD kills more women than all cancers combined — and 50% are misdiagnosed.</h3>
+          <p class="card-body">The Cardio AI Institute's <span class="hi-pink">Women's Cardiovascular Health Platform</span> uses gender-specific AI trained on 500,000+ female patient records to detect atypical symptoms, monitor high-risk pregnancies in real time, and prevent peripartum cardiomyopathy, preeclampsia, and postpartum complications. Our 2030 vision: 500,000+ pregnancies monitored, 10,000+ complications prevented, 40% reduction in maternal CVD mortality. Your donation makes this possible.</p>
+          <div class="card-cta-row"><a class="cta-pill pink" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Support Women's Heart Health →</a><span class="cta-place">Women's health page · OB-GYN outreach · maternal health section</span></div>
+        </div>
+      </div>
+
+      <!-- 3. Democratization -->
+      <div class="promo-card">
+        <div class="card-accent teal"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-equity">Equity & Access Section</span><span class="card-placement">Placement: equity page · global partnerships</span></div>
+          <h3 class="card-title">AI-powered cardiac care shouldn't depend on your zip code or income.</h3>
+          <p class="card-body">The Cardio AI Institute's <span class="hi-teal">Democratization of Care</span> pillar brings AI cardiac screening tools to community health centers, rural clinics, and under-resourced health systems across the U.S. and globally. We partner with Medicaid programs covering 40% of U.S. births, health ministries in emerging economies, and academic centers in low-resource settings — delivering world-class cardiovascular AI diagnostics and education free of charge. Because every heartbeat deserves the same chance at life.</p>
+          <div class="card-cta-row"><a class="cta-pill teal" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Support Equitable Care →</a><span class="cta-place">Equity page · community health · global partnerships page</span></div>
+        </div>
+      </div>
+
+      <!-- 4. Sticky Bar -->
+      <div class="promo-card">
+        <div class="card-accent sky"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-banner">Sticky Announcement Bar</span><span class="card-placement">Placement: site-wide sticky header</span></div>
+          <h3 class="card-title">New: Women's Health Platform + Democratization of Care — support all 6 pillars. 100% of donations reach the mission.</h3>
+          <p class="card-body">Starting at $25 · One-time or monthly · Powered by Zeffy · Zero fees · cardioaiinstitute.com</p>
+          <div class="card-cta-row"><a class="cta-pill blue" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Today</a><span class="cta-place">Sticky header bar · site-wide announcement banner</span></div>
+        </div>
+      </div>
+
+      <!-- 5. Email Newsletter -->
+      <div class="promo-card">
+        <div class="card-accent blue"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-email">Email Newsletter Block</span><span class="card-placement">Placement: newsletter · donor outreach campaigns</span></div>
+          <h3 class="card-title">We've expanded our mission — and we need you with us.</h3>
+          <p class="card-body">At Cardio AI Institute, we've always believed that AI has the power to transform cardiovascular care. Today, we're taking that belief further with two new campaign pillars:<br><br><span class="hi-pink">Women's Cardiovascular Health Platform</span> — Because women face a 50% heart attack misdiagnosis rate and CVD is the leading cause of maternal death. Our AI platform is changing that with gender-specific diagnostics, obstetrics integration, and real-time pregnancy monitoring.<br><br><span class="hi-teal">Democratization of Care</span> — Because access to life-saving cardiac AI shouldn't be a privilege. We're deploying tools in underserved clinics, rural hospitals, and emerging economies worldwide.<br><br>Thanks to Zeffy, <span class="hi-red">100% of your donation</span> — from $25 to $25,000 — reaches these missions directly. No fees. Pure impact.</p>
+          <div class="card-cta-row"><a class="cta-pill blue" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Make your gift today →</a><span class="cta-place">Email newsletter · donor re-engagement campaigns</span></div>
+        </div>
+      </div>
+
+      <!-- 6. Social Media -->
+      <div class="promo-card">
+        <div class="card-accent purple"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-social">Social Media Post</span><span class="card-placement">Placement: LinkedIn · X · Facebook · Instagram</span></div>
+          <h3 class="card-title">We just expanded our mission to include women's heart health and equitable care for underserved communities.</h3>
+          <p class="card-body">Did you know CVD kills more women than all cancers combined — and 50% are misdiagnosed? Or that millions in underserved communities have zero access to cardiac AI tools that could save their lives?<br><br>Cardio AI Institute is changing both. Our expanded "Donate to Save Lives" campaign now has 6 pillars — including a dedicated Women's Health Platform and Democratization of Care initiative.<br><br>100% of every donation reaches the mission. Starting at $25. Link in bio.<br><br><span class="hi-blue">#CardioAI #WomensHealth #HeartDisease #HealthEquity #AIinMedicine #SaveLives #CardioAIInstitute #MaternalHealth</span></p>
+          <div class="card-cta-row"><a class="cta-pill blue" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Link</a><span class="cta-place">LinkedIn · X (Twitter) · Facebook · Instagram caption</span></div>
+        </div>
+      </div>
+
+      <!-- 7. Exit Popup -->
+      <div class="promo-card">
+        <div class="card-accent red"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-popup">Exit Intent Pop-Up</span><span class="card-placement">Placement: exit intent overlay · modal</span></div>
+          <h3 class="card-title">Before you go — did you know heart disease kills a woman every 80 seconds?</h3>
+          <p class="card-body">The Cardio AI Institute is fighting back with AI that gives women and underserved communities a fighting chance. Our Women's Health Platform is on track to monitor 500,000+ pregnancies annually by 2030. Our Democratization of Care initiative is bringing cardiac AI to communities that have never had access.<br><br>Your gift — starting at $25 — makes it real. And thanks to Zeffy, <span class="hi-red">100% reaches the mission.</span></p>
+          <div class="card-cta-row"><a class="cta-pill red" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Yes, I want to help save lives</a><span class="cta-place">Exit intent popup · modal overlay · donation prompt</span></div>
+        </div>
+      </div>
+
+      <!-- 8. Footer CTA -->
+      <div class="promo-card">
+        <div class="card-accent sky"></div>
+        <div class="card-inner">
+          <div class="card-meta"><span class="card-tag tag-footer">Website Footer CTA</span><span class="card-placement">Placement: site footer · about page · sidebar</span></div>
+          <h3 class="card-title">Six pillars. One mission. Every heartbeat matters.</h3>
+          <p class="card-body">Support AI education, research, technology, global outreach, <span class="hi-pink">women's cardiovascular health</span>, and <span class="hi-teal">equitable care for underserved communities</span>. Starting at $25 · one-time or monthly · <span class="hi-blue">100% mission impact</span> via Zeffy.</p>
+          <div class="card-cta-row"><a class="cta-pill blue" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate to Save Lives</a><span class="cta-place">Site footer · about page · research pages · sidebar widget</span></div>
+        </div>
+      </div>
+
+    </div><!-- /promo-grid -->
+  </div>
+</section>
+
+<!-- ── DONATE BANNER ── -->
+<div class="container">
+  <div class="donate-banner">
+    <h2>Every heartbeat deserves a smarter future.</h2>
+    <p>Six pillars. One mission. 100% of your donation reaches AI education, research, technology, women's cardiovascular health, and equitable care for underserved communities worldwide — zero platform fees via Zeffy.</p>
+    <div class="btns">
+      <a class="btn-primary" href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate to Save Lives →</a>
+      <a class="btn-ghost" href="https://cardio-ai-womens-cvd-health.vercel.app/" target="_blank">Women's Health Platform</a>
+      <a class="btn-ghost" href="https://cardioaiinstitute.com" target="_blank">cardioaiinstitute.com</a>
+    </div>
+    <p class="note">Powered by Zeffy · Secure · Zero fees · Dublin, Ohio & San Francisco, CA · +1 (614) 967-8728</p>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer">
+  <div class="logo-text">Cardio AI Institute</div>
+  <div class="tagline">Global Institute · Advancing AI in Cardiovascular Medicine</div>
+  <div class="links">
+    <a href="https://cardioaiinstitute.com" target="_blank">cardioaiinstitute.com</a>
+    <a href="https://cardio-ai-womens-cvd-health.vercel.app/" target="_blank">Women's Health Platform</a>
+    <a href="https://www.zeffy.com/en-US/donation-form/donate-to-save-lives-139" target="_blank">Donate Now</a>
+    <a href="mailto:info@cardioaiinstitute.com">info@cardioaiinstitute.com</a>
+    <a href="tel:+16149678728">+1 (614) 967-8728</a>
+  </div>
+  <div class="copy">© 2026 Cardio AI Institute. All rights reserved. Dublin, Ohio & San Francisco, CA.</div>
+</footer>
+
+</body>
+</html>
